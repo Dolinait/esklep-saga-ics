@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sklep z akcesoriami Mercedes-Benz | SAGA</title>
+<meta name="description" content="Oryginalne akcesoria Mercedes-Benz w SAGA — Autoryzowanym Dealerze Mercedes-Benz na Śląsku. Ruda Śląska i Świerklany k. Rybnika. Doradztwo, montaż w serwisie, odbiór w salonie.">
+<meta name="theme-color" content="#0b0b0e">
+<meta property="og:title" content="Sklep z akcesoriami Mercedes-Benz | SAGA">
+<meta property="og:description" content="Oryginalne akcesoria Mercedes-Benz u Autoryzowanego Dealera na Śląsku.">
+<meta property="og:image" content="assets/img/Elegancka-flota-Mercedes-Benz-Certified-1920x724.png">
+<link rel="icon" href="assets/img/favicon.ico">
+<link rel="preload" href="assets/fonts/mbcorpostext-regular-webfont.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/mbcorpoatitlecond-regular-webfont.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left"><span>Autoryzowany Dealer Mercedes-Benz</span> <span class="muted">·</span> <span>Ruda Śląska</span> <span class="muted">·</span> <span>Świerklany k. Rybnika</span></div>
+    <div class="tb-right">
+      <a href="tel:+48328882000">+48 32 888 20 00</a>
+      <a class="tb-hide" href="https://rcm-saga.pl/" rel="noopener">rcm-saga.pl ↗</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#/" class="brand" aria-label="SAGA Mercedes-Benz — sklep z akcesoriami">
+      <img src="assets/img/logo-saga-w.png" alt="SAGA" width="1024" height="190">
+      <span class="brand-sub">Sklep<br>z akcesoriami</span>
+    </a>
+    <nav class="nav-menu" id="navMenu" aria-label="Kategorie"></nav>
+    <div class="nav-actions">
+      <form class="search" id="searchForm" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <label class="sr-only" for="q">Szukaj</label>
+        <input id="q" type="search" placeholder="Szukaj produktu lub numeru" autocomplete="off">
+      </form>
+      <a class="icon-btn" href="#/zapytanie" aria-label="Lista zapytania">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+        <span class="lbl">Zapytanie</span>
+        <span class="badge" id="inqCount" data-n="0">0</span>
+      </a>
+      <button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <form class="mobile-search" id="mSearchForm" role="search">
+    <input id="mq" type="search" placeholder="Szukaj produktu lub numeru katalogowego" autocomplete="off" aria-label="Szukaj">
+  </form>
+</header>
+
+<main id="app"><div class="loading">Ładowanie katalogu…</div></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo" src="assets/img/logo-saga-w.png" alt="SAGA" width="1024" height="190">
+        <p class="muted" style="max-width:360px">Autoryzowany Dealer Mercedes-Benz. SAGA-ICS — na Śląsku od 2000 roku. Oryginalne akcesoria Mercedes-Benz z doradztwem i montażem w naszym serwisie.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/icssaga" rel="noopener" aria-label="Facebook"><img src="assets/img/facebook-fb-social-icon.svg" alt=""></a>
+          <a href="https://www.instagram.com/sagaics/" rel="noopener" aria-label="Instagram"><img src="assets/img/instagram-socials-social-media-icon.svg" alt=""></a>
+          <a href="https://www.linkedin.com/company/sagaics" rel="noopener" aria-label="LinkedIn"><img src="assets/img/linkedin-socials-social-media-icon.svg" alt=""></a>
+          <a href="https://www.youtube.com/@SAGA-ICS" rel="noopener" aria-label="YouTube"><img src="assets/img/video-you-tube-youtube.svg" alt=""></a>
+        </div>
+      </div>
+      <div>
+        <h5>Sklep</h5>
+        <ul id="footCats"></ul>
+      </div>
+      <div>
+        <h5>Informacje</h5>
+        <ul>
+          <li><a href="#/jak-zamawiac">Jak zamawiać</a></li>
+          <li><a href="#/zapytanie">Lista zapytania</a></li>
+          <li><a href="https://rcm-saga.pl/serwis/czesciiakcesoria/" rel="noopener">Części i akcesoria w serwisie</a></li>
+          <li><a href="https://rcm-saga.pl/kontakt/?dzial=czesci-akcesoria#formularz-kontaktowy" rel="noopener">Kontakt z działem części</a></li>
+          <li><a href="https://rcm-saga.pl/faq/" rel="noopener">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Salony</h5>
+        <ul>
+          <li>SAGA Mercedes-Benz<br><span class="muted">ul. Szyb Barbary 3, Ruda Śląska</span></li>
+          <li>SAGA Mercedes-Benz<br><span class="muted">ul. Żorska 39, 44-266 Świerklany</span></li>
+          <li><a href="tel:+48328882000">+48 32 888 20 00</a></li>
+          <li><a href="mailto:info@rcm-saga.mercedes-benz.pl">info@rcm-saga.mercedes-benz.pl</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> SAGA-ICS Sp. z o.o., ul. Szyb Barbary 3, Ruda Śląska · Autoryzowany Dealer Mercedes-Benz</span>
+      <span>
+        <a href="https://rcm-saga.pl/regulamin/" rel="noopener">Regulamin</a> ·
+        <a href="https://rcm-saga.pl/polityka-prywatnosci/" rel="noopener">Polityka prywatności</a> ·
+        <a href="https://rcm-saga.pl/cookies/" rel="noopener">Cookies</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/products.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
